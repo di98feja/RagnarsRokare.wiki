@@ -3,7 +3,7 @@ MobAILib is a library that can used to replace the built in AI of Characters ins
 The goal is to provide a range of AI types and behaviours that can be used by modders to create a more living world.
 
 ### Example implementation of mob AI ###
-The code can also be found inside the MobAILib [repository]()
+The code can also be found inside the MobAILib [repository](https://github.com/di98feja/RagnarsRokare/blob/master/MobAI/Mobs/ExampleAI.cs)
 
 `using Stateless;`  
 Stateless (see their [GitHub](https://github.com/dotnet-state-machine/stateless)) is a lightweight Finite State Machine that we use  
