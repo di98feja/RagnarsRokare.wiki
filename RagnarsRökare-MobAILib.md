@@ -1,4 +1,3 @@
-## RagnarsRökare MobAILib ##
 MobAILib is a library that can used to replace the built in AI of Characters inside Valheim.  
 The goal is to provide a range of AI types and behaviours that can be used by modders to create a more living world.
 
